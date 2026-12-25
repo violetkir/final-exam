@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PetNest — Adopt & Care</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link">
+        <img src="images/logo.jpg" alt="PetNest logo" class="brand-logo">
+      </a>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="index.html#catalog">Catalog</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-box">
+          <h1>Find a loyal friend at PetNest</h1>
+          <p>
+            We help rescued cats and dogs find warm, permanent homes while welcoming volunteers
+            who want to spend time caring for animals.
+          </p>
+          <div class="hero-actions">
+            <a href="#catalog" class="btn">Browse adoptable pets</a>
+            <a href="contact.html" class="btn btn-outline">Volunteer or inquire</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Adoptable Pets</h2>
+          <p>Filter by species and click a pet to prefill your adoption request on the contact page.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter pets by species">
+          <button type="button" class="btn btn-outline is-active" data-filter="all">All</button>
+          <button type="button" class="btn btn-outline" data-filter="Cat">Cats</button>
+          <button type="button" class="btn btn-outline" data-filter="Dog">Dogs</button>
+        </div>
+
+        <div class="pet-grid">
+          <article class="pet-card" data-species="Cat" data-pet-label="Milo (Cat)">
+            <img src="images/pet-milo.jpg" alt="Milo the cat resting comfortably" class="pet-photo">
+            <div class="pet-body">
+              <span class="pet-species">Cat</span>
+              <h3>Milo</h3>
+              <p class="pet-desc">Calm, affectionate 2-year-old tabby who loves sunny windowsills and gentle play.</p>
+              <button type="button" class="btn adopt-btn">Apply to adopt</button>
+            </div>
+          </article>
+
+          <article class="pet-card" data-species="Dog" data-pet-label="Luna (Dog)">
+            <img src="images/pet-luna.jpg" alt="Luna the friendly dog smiling" class="pet-photo">
+            <div class="pet-body">
+              <span class="pet-species">Dog</span>
+              <h3>Luna</h3>
+              <p class="pet-desc">Energetic 3-year-old pup eager for morning walks, fetch, and cozy evenings.</p>
+              <button type="button" class="btn adopt-btn">Apply to adopt</button>
+            </div>
+          </article>
+
+          <article class="pet-card" data-species="Cat" data-pet-label="Oliver (Cat)">
+            <img src="images/pet-oliver.jpg" alt="Oliver the curious young cat" class="pet-photo">
+            <div class="pet-body">
+              <span class="pet-species">Cat</span>
+              <h3>Oliver</h3>
+              <p class="pet-desc">Playful 1-year-old cat who gets along well with attentive indoor families.</p>
+              <button type="button" class="btn adopt-btn">Apply to adopt</button>
+            </div>
+          </article>
+
+          <article class="pet-card" data-species="Dog" data-pet-label="Max (Dog)">
+            <img src="images/pet-max.jpg" alt="Max the gentle dog waiting calmly" class="pet-photo">
+            <div class="pet-body">
+              <span class="pet-species">Dog</span>
+              <h3>Max</h3>
+              <p class="pet-desc">Loyal 4-year-old companion who enjoys steady routines and calm walks.</p>
+              <button type="button" class="btn adopt-btn">Apply to adopt</button>
+            </div>
+          </article>
+
+          <article class="pet-card" data-species="Cat" data-pet-label="Bella (Cat)">
+            <img src="images/pet-bella.jpg" alt="Bella the gentle cat sitting quietly" class="pet-photo">
+            <div class="pet-body">
+              <span class="pet-species">Cat</span>
+              <h3>Bella</h3>
+              <p class="pet-desc">Sweet 2-year-old cat who enjoys soft blankets, quiet rooms, and chin scratches.</p>
+              <button type="button" class="btn adopt-btn">Apply to adopt</button>
+            </div>
+          </article>
+
+          <article class="pet-card" data-species="Dog" data-pet-label="Charlie (Dog)">
+            <img src="images/pet-charlie.jpg" alt="Charlie the cheerful dog outdoors" class="pet-photo">
+            <div class="pet-body">
+              <span class="pet-species">Dog</span>
+              <h3>Charlie</h3>
+              <p class="pet-desc">Friendly 2-year-old dog who loves park strolls, toys, and meeting new people.</p>
+              <button type="button" class="btn adopt-btn">Apply to adopt</button>
+            </div>
+          </article>
+        </div>
+        
+      </div>
+    </section>
+
+    <section id="faq" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Frequently Asked Questions</h2>
+          <p>Quick answers about adoption, volunteering, and visiting PetNest.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How do I apply to adopt a pet?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Click "Apply to adopt" on any pet card above to send their name and species straight to our contact form, then fill in your details.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Can I volunteer without adopting a pet right now?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Yes! Open the Contact page, choose "Volunteer" as your reason, and share your availability and preferences.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Are pets vaccinated and health-checked before adoption?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Every animal at PetNest receives basic veterinary care, health checks, and up-to-date vaccinations before going home.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p>© 2026 PetNest. All rights reserved.</p>
+        <p class="footer-meta"> CSE6624 | Kuralay Mukhan | 080327650454 | niche-3</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="index.html#catalog">Catalog</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

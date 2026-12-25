@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact PetNest</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link">
+        <img src="images/logo.jpg" alt="PetNest logo" class="brand-logo">
+      </a>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="index.html#catalog">Catalog</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+ <main class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Get in Touch</h2>
+        <p>Leave your contact details to adopt a pet, volunteer, or share your preferences.</p>
+      </div>
+
+      <div class="contact-layout">
+        <div>
+          <div class="form-box">
+            <form id="contact-form" novalidate>
+              <div class="form-field">
+                <label for="full-name">Full Name *</label>
+                <input type="text" id="full-name" name="fullName" placeholder="Your name">
+                <span class="error-msg" id="name-error" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com">
+                <span class="error-msg" id="email-error" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="phone">Phone (optional)</label>
+                <input type="tel" id="phone" name="phone" placeholder="+7 (700) 000-00-00">
+                <span class="error-msg" id="phone-error" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="reason">How would you like to help or connect? *</label>
+                <select id="reason" name="reason">
+                  <option value="">Select an option</option>
+                  <option value="Adopt a pet">Adopt a pet</option>
+                  <option value="Volunteer">Volunteer</option>
+                  <option value="General question">General question</option>
+                </select>
+                <span class="error-msg" id="reason-error" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="preferences">Pet selection & preferences (optional)</label>
+                <textarea
+                  id="preferences"
+                  name="preferences"
+                  rows="4"
+                  placeholder="Write a chosen pet or your preferences (e.g., calm cat, weekend volunteering)..."
+                ></textarea>
+                <span class="error-msg" id="preferences-error" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn">Send request</button>
+            </form>
+
+            <div id="form-success" class="success-box" hidden role="status">
+              Thank you! Your message has been saved below.
+            </div>
+          </div>
+
+          <section class="notes-box" aria-labelledby="saved-notes-heading">
+            <div class="notes-header">
+              <h3 id="saved-notes-heading">Saved Requests & Notes</h3>
+              <button type="button" id="clear-notes-btn" class="btn btn-outline btn-sm">Clear all</button>
+            </div>
+            <ul id="saved-notes-list" class="notes-list"></ul>
+          </section>
+        </div>
+
+        <aside class="info-box">
+          <h3>PetNest Info</h3>
+          <p><strong>Email:</strong> hello@petnest.example</p>
+          <p><strong>Hours:</strong> Tue–Sun, 10:00 – 19:00</p>
+          <p><strong>Location:</strong> Almaty, PetNest Shelter Hub</p>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p>© 2026 PetNest. All rights reserved.</p>
+        <p class="footer-meta"> CSE6624 | Kuralay Mukhan | 080327650454 | niche-3</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="index.html#catalog">Catalog</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
