@@ -26,6 +26,9 @@
 - Mobile view: screenshots/mobile.png
 - JS feature: screenshots/js-feature.png
 - Form / saved notes: screenshots/form.png
+  
+## Images
+Images are taken from free online stock.
 
 ## AI Note
 Used Gemini for layout help, debugging duplicate variable errors, and drafting form/localStorage code. Reviewed and tested locally.
